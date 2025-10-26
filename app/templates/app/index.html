@@ -1,29 +1,30 @@
-{% extends "base.html" %}
-{% load static %}
-{% block title %}
-    Главная страница
-{% endblock %}
+<html>
+<body style="background-color: #bf00ff;">
 
-{% block content %}
-    <h1>Главная страница</h1>
-    {% for product in products %}
-        <h2>{{ product.name }}</h2>
-        <p>{{ product.description }}</p>
-        <p>{{ product.price }}</p>
-        <img src="{{ product.image_url }}" alt="{{ product.name }}">
-        <p>{{ product.category.name }}</p>
-        <p>{{ product.brand.name }}</p>
-    {% endfor %}
+<h1 style="color: rgb(255, 255, 255);">Wildberries</h1>
 
-    <h2>Категории</h2>
-    {% for category in categories %}
-        <h3>{{ category.name }}</h3>
-        <p>{{ category.parent_category.name }}</p>
-    {% endfor %}
+<div style="background: white; padding: 10px; margin: 10px;">
+<img src="https://i.pinimg.com/originals/f3/cb/f4/f3cbf4555a1abcc170e08c9d2e7bc6c4.jpg" alt="Накладные ногти с фигурками бантик сердечко" width="180" height="200">
+<h3>Накладные ногти с фигурками бантик сердечко</h3>
+<p style="color: rgb(137, 8, 169); font-weight: bold;">297 руб.</p>
+<button style="background: rgb(137, 8, 169); color: white;">Купить</button>
+</div>
 
-    <h2>Бренды</h2>
-    {% for brand in brands %}
-        <h3>{{ brand.name }}</h3>
-        <p>{{ brand.country }}</p>
-    {% endfor %}
-{% endblock %}
+<div style="background: white; padding: 10px; margin: 10px;">
+<img src="https://avatars.mds.yandex.net/get-mpic/14635071/2a00000196aed6c0f128b7d248e5b86a9c9d/orig" alt="Том Каулитц Ростовая фигура 2" width="180" height="200">
+<h3>Том Каулитц Ростовая фигура 2</h3>
+<p style="color: rgb(137, 8, 169); font-weight: bold;">1188 руб.</p>
+<button style="background: rgb(137, 8, 169); color: white;">Купить</button>
+</div>
+
+<div style="background: white; padding: 10px; margin: 10px;">
+<img src="https://basket-26.wbbasket.ru/vol4611/part461170/461170829/images/big/1.webp" alt="Тарелка с принтом Макс Ферстаппен, Ø 20 см" width="170" height="200">
+<h3>Тарелка с принтом "Макс Ферстаппен", Ø 20 см</h3>
+<p style="color: rgb(137, 8, 169); font-weight: bold;">600 руб.</p>
+<button style="background: rgb(137, 8, 169); color: white;">Купить</button>
+</div>
+
+<p style="background: rgb(121, 0, 132); color: white; padding: 10px;">© Wildberries</p>
+
+</body>
+</html>
